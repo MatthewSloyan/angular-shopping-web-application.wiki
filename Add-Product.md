@@ -1,0 +1,5 @@
+This feature is only available if logged in as the admin.
+
+The Admin is giving a form to fill in with multiple options such as title, platform, description, price and image link. All the form fields are required and it won't let you add the product unless they're all filled in.
+
+Once the details are filled in hit the "Add Product" button which will add the details to the server and display on the home page.
