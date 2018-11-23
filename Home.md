@@ -1,0 +1,26 @@
+This application is a basic implementation of a video game shopping website. There are multiple pages which will be described below along with how to use them.
+
+Overall the project uses Angular Material for styling and elements.
+
+# Home Page
+The home page is the base for the application, it's where all the products are displayed. 
+
+Each product is displayed in a grid. The number of columns in the grid depends on the size of the window and changes dynamically with the window. For each product you will see a platform image (specific to each platform), the title, platform, game image, description, price and the ability to add to cart (if logged in). There is also a delete product button but it's only available to the Admin.
+
+If logged in an icon and your username will display in the top right hand corner which also links to the profile page.
+
+In the top left hand corner you will find the menu button which will slide out the menu with the options and elements listed below. Each of the pages are detailed further below.
+
+* Home Page - Links back to the home page.
+* Add Product - Allows the admin to add a purchasable product. (Only available if logged in as the admin)
+* Profile - Displayed the logged in user details.
+* Login - Allows the user to login with their username and password.
+* Sign-Up - Allows the user to create a new account to login and purchase products.
+* Cart - Displays the users cart of items they have added.
+
+All menu options use routing to swap between pages.
+
+# Features worth mentioning
+* The fact only the admin is able to add/delete a product.
+* Responsive grid layout so no matter the size of your window it displays right.
+
