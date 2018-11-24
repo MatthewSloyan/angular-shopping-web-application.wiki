@@ -4,6 +4,14 @@ If not logged in the user will be given the option to enter a username and passw
 
 If the user is logged in they will be given the option to log out.
 
+## Preloaded User Information
+
+Username: Admin 
+Password: 1234
+
+Username: Matthew
+Password: 1234
+
 ## Features worth mentioning
 * Form validation
 * Username and password validation
