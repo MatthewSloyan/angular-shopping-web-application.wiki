@@ -1,0 +1,10 @@
+# Login Page
+
+If not logged in the user will be given the option to enter a username and password. Once entered the data will be compared against the database and if correct the user will be logged in and directed to the home page. If the details are incorrect a popup error message will be displayed.
+
+If the user is logged in they will be given the option to log out.
+
+## Features worth mentioning
+* Form validation
+* Username and password validation
+* Easy to understand popup error message.
