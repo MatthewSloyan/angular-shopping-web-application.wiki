@@ -5,11 +5,15 @@ Overall the project uses Angular Material for styling and elements. I have used 
 # Home Page
 The home page is the base for the application, it's where all the products are displayed. 
 
-Each product is displayed in a grid. The number of columns in the grid depends on the size of the window and changes dynamically with the window. For each product you will see a platform image (specific to each platform), the title, platform, game image, description, price and the ability to add to cart (if logged in). There is also a delete product button but it's only available to the Admin.
-
 ![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home1.JPG)
 
+Each product is displayed in a grid. The number of columns in the grid depends on the size of the window and changes dynamically with the window. For each product you will see a platform image (specific to each platform), the title, platform, game image, description, price and the ability to add to cart (if logged in). There is also a delete product button but it's only available to the Admin.
+
+![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home5.JPG)
+
 If logged in an icon and your username will display in the top right hand corner which also links to the profile page.
+
+![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home3.JPG)
 
 In the top left hand corner you will find the menu button which will slide out the menu with the options and elements listed below. Each of the pages are detailed further below.
 
@@ -20,9 +24,14 @@ In the top left hand corner you will find the menu button which will slide out t
 * Sign-Up - Allows the user to create a new account to login and purchase products.
 * Cart - Displays the users cart of items they have added.
 
+![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home4.JPG)
+
+The page is also responsive  so 
+
 All menu options use routing to swap between pages.
 
 # Features worth mentioning
 * The fact only the admin is able to add/delete a product.
+* Platform dependent images on every product.
 * Responsive grid layout so no matter the size of your window it displays right.
 
