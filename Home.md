@@ -26,12 +26,17 @@ In the top left hand corner you will find the menu button which will slide out t
 
 ![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home4.JPG)
 
-The page is also responsive  so 
+The page is also responsive if you drag the window in or out the grid of products will scale accordingly as shown below.
+
+![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home6.JPG)
+![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home7.JPG)
 
 All menu options use routing to swap between pages.
 
 # Features worth mentioning
 * The fact only the admin is able to add/delete a product.
 * Platform dependent images on every product.
+* Clean consistent design
+* The ability to add a product to a specific logged in users cart. (Uses a nested document on the database).
 * Responsive grid layout so no matter the size of your window it displays right.
 
