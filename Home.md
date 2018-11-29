@@ -10,7 +10,13 @@ The home page is the base for the application, it's where all the products are d
 ![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home1.JPG)
 
 ## Product Display
-Each product is displayed in a grid. The number of columns in the grid depends on the size of the window and changes dynamically with the window. For each product you will see a platform image (specific to each platform), the title, platform, game image, description, price and the ability to add to cart (if logged in). There is also a delete product button but it's only available to the Admin.
+Each product is displayed in a grid. The number of columns in the grid depends on the size of the window and changes dynamically with the window. For each product you will see a platform image (specific to each platform), the title, platform, game image, description and the price.
+
+### Delete Product
+There is also a delete product button but it's only available to the Admin. **Please note, sometimes you need to go to another page and back to see the product deletion. As once running on the server the page reload function no longer worked so I had to remove it.**
+
+### Add to cart
+The user if logged in can also add a product to the cart, if they're not logged in it will display an error message like below.
 
 ![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home5.JPG)
 
