@@ -1,9 +1,10 @@
-# Profile Page
+## Profile Page
 
 If logged in the user details will be displayed with the option to edit the user details, log out and delete user details.
 
 ![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Profile%203.JPG)
 
+## If not logged in
 If not logged in the user will be displayed the message "Please log in to view your profile." and the option to log in.
 
 ## Edit User
@@ -19,3 +20,6 @@ If selected the user will be logged out and returned to the login page.
 
 # Features worth mentioning
 * The ability to view, edit and delete your account easily.
+* Form validation on edit user
+* Responsive scaling
+* Username validation on edit user
