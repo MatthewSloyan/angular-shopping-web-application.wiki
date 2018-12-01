@@ -16,7 +16,7 @@ Each product is displayed in a grid. The number of columns in the grid depends o
 There is also a delete product button but it's only available to the Admin. **Please note, sometimes you need to go to another page and back to see the product deletion. As once running on the server the page reload function no longer worked so I had to remove it.**
 
 ### Add to cart
-The user if logged in can also add a product to the cart, if they're not logged in it will display an error message like below.
+The user if logged in can also add a product to the cart, if they're not logged in it will display an error message like below. Adding to the cart works by getting the logged in user data which includes their current cart. It then adds the new product to a array of cart objects and then updates it the database using the same update function for re-usability.
 
 ![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home5.JPG)
 
@@ -28,12 +28,12 @@ If logged in an icon and your username will display in the top right hand corner
 ## Menu
 In the top left hand corner you will find the menu button which will slide out the menu with the options and elements listed below. Each of the pages are detailed further below.
 
-* Home Page - Links back to the home page.
-* Add Product - Allows the admin to add a purchasable product. (Only available if logged in as the admin)
-* Profile - Displayed the logged in user details.
-* Login - Allows the user to login with their username and password.
-* Sign-Up - Allows the user to create a new account to login and purchase products.
-* Cart - Displays the users cart of items they have added.
+* [Home Page](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/wiki) - Links back to the home page.
+* [Add Product](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/wiki/Add-Product) - Allows the admin to add a purchasable product. (Only available if logged in as the admin)
+* [Profile](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/wiki/Profile) - Displayed the logged in user details.
+* [Login](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/wiki/Login) - Allows the user to login with their username and password.
+* [Sign-Up](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/wiki/Sign-Up) - Allows the user to create a new account to login and purchase products.
+* [Cart ](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/wiki/Cart)- Displays the users cart of items they have added.
 
 ![](https://github.com/MatthewSloyan/Data-Representation-Querying-Project/blob/master/Wiki%20Images/Home4.JPG)
 
